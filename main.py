@@ -15,8 +15,11 @@ files_db = []
 
 @app.on_event("startup")
 async def start():
-    await client.start()
-    print("Telegram Connected")
+    try:
+        await client.connect()
+        print("Server started (no login)")
+    except Exception as e:
+        print("Error:", e)
 
 # Upload
 @app.post("/upload")
