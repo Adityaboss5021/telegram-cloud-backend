@@ -6,8 +6,8 @@ import os
 app = FastAPI()
 
 # ❗ API details environment variables se lo (safe)
-api_id = int(os.getenv("39977451"))
-api_hash = os.getenv("152813622f85748931086060dc35d43e")
+api_id = int(os.getenv("API_ID"))
+api_hash = os.getenv("API_HASH")
 
 client = TelegramClient("session", api_id, api_hash)
 
